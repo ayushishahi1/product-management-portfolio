@@ -1,15 +1,16 @@
-# Technical Overview and Product Trade-offs
+# Technical Design Notes | Portfolio Concepts
 
-These are architecture **proposals**, not evidence of implemented backend systems. The HTML prototypes run entirely in the browser and keep temporary state in memory.
+**These are proposed architectures, not deployed integrations.** All three HTML demos run offline and reset on refresh.
+
+## AI Product Knowledge Hub
+**Problem:** Product documentation quality suffers when requirements, UX behavior and user guidance diverge.
+**Proposed future services:** Requirements intake API → authorized source retrieval → agent/orchestrator for analysis and drafting → claim/source validation → review queue → publishing integration. Controls: RBAC, tenant isolation, logging, PII redaction, prompt-injection defenses, versioned approvals, human sign-off. Evaluation: groundedness, factual accuracy, review rework, task success, time-to-approval. **Current demo:** deterministic text templates and client-side state; no LLM.
 
 ## PayFlow Ops
-**Proposed flow:** payment processor API/webhook or settlement batch → schema checks → normalized transaction store → deterministic matching → exception queue → role-restricted review → audit events. API contracts would specify identifiers, currencies, statuses, error handling, pagination and idempotency. **Trade-off:** prioritize explainability and auditability over anomaly ML in MVP.
+Payment processor API/webhook or settlement batch → schema checks → normalized records → deterministic matching → exception queue → role-restricted review and audit trail. Address idempotency, signed webhooks, retries, missing settlements, currency handling and least-privilege access. Proposed KPIs: reconciliation match rate, exception age, investigation time.
 
 ## OrderSync
-**Proposed flow:** sales channel/ERP order → validation → inventory availability → concurrency-safe reservation → order status → warehouse fulfillment events → dashboard. Specify atomic reservation or compensating transactions, idempotent writes, stale data policy and RBAC. **Trade-off:** inventory correctness before predictive demand features.
+Order intake → validation → availability check → concurrency-safe reservation → confirmation → fulfillment status events. Address oversell prevention, idempotency, stale inventory, cancellation releases, retries, and RBAC. Proposed KPIs: oversell rate, fulfillment timeliness, order cycle time.
 
-## AI Documentation Workflow
-**Proposed flow:** approved source selection → agent role 1 source analysis → role 2 drafting → role 3 validation checks → human approval → reviewed publication. The browser demo uses hardcoded fictional examples, **not an LLM**. **Trade-off:** maintain review gates and traceability instead of autonomous publication.
-
-## What is not implemented
-No servers, databases, real API calls, authentication, deployment pipelines, real AI models, client assets or production performance claims. The demos illustrate user journeys and product choices only.
+## Limitations
+No server, real database, production security, AI model, live APIs or deployed employer product. Do not claim these prototypes prove backend implementation or achieved commercial outcomes.
