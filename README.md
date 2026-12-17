@@ -1,21 +1,18 @@
 # Ayushi Shahi | Product Management Portfolio
 
-**Senior Technical Product Manager | AI-enabled workflows | Healthcare analytics | FinTech | B2B Commerce SaaS**
+**AI-enabled product workflows | FinTech | B2B Commerce SaaS**
 
-I work across product requirements, cross-functional delivery, API and data integration requirements, Agile planning, UAT and product enablement. This portfolio contains one **sanitized professional-experience case study** and two **independent conceptual product PRDs**.
+Explore three projects. All prototypes are independent, browser-only demonstrations using synthetic examples. No live APIs, real client data, or employer code are included.
 
-## Explore the projects
+| Project | Product artifact | Interactive demo | Technical decisions | Outcome measures |
+|---|---|---|---|---|
+| AI-assisted Healthcare Knowledge Experience | [Sanitized case study](AI_HEALTHCARE_CASE_STUDY.md) | [AI workflow demo](ai-docs-demo.html) | Human review, source validation, controlled change | Proposed: review rework, time to approved guide, task success |
+| PayFlow Ops | [PRD](PAYFLOW_OPS_PRD.md) | [Reconciliation dashboard](payflow-demo.html) | Deterministic matching, webhook idempotency, RBAC | Proposed: match rate, exception aging, investigation time |
+| OrderSync | [PRD](ORDERSYNC_PRD.md) | [Order & inventory demo](ordersync-demo.html) | Reservation consistency, retries, order state | Proposed: oversell rate, order cycle time, fulfillment rate |
 
-| Project | Type | What it demonstrates |
-|---|---|---|
-| [AI-assisted Healthcare Knowledge Experience](AI_HEALTHCARE_CASE_STUDY.md) | Sanitized account of professional work | AI agent workflow design, human review, documentation delivery, healthcare product enablement |
-| [PayFlow Ops](PAYFLOW_OPS_PRD.md) | Independent conceptual PRD | Payments, settlement reconciliation, APIs, exceptions, GTM |
-| [OrderSync](ORDERSYNC_PRD.md) | Independent conceptual PRD | B2B order management, inventory reservation, integrations, UAT |
+## How to view demos
+- On GitHub, click each HTML file and use **Download raw file**, then open it locally in Chrome or Edge; **GitHub does not run HTML apps inside the code viewer**.
+- For a browser-hosted live experience, publish **only after approval** with GitHub Pages (Settings → Pages → Deploy from a branch → main / root). Then visit `https://ayushishahi1.github.io/product-management-portfolio/payflow-demo.html` (and the analogous other demo paths). Pages requires public visibility on GitHub Free; confirm current plan/settings.
 
-## Skills evidenced
-Product discovery and scoping · PRDs · stakeholder alignment · backlog prioritization · user stories · acceptance criteria · API integration requirements · ETL/data quality concepts · cross-team coordination · UAT · release readiness · GTM enablement · AI-assisted knowledge workflows.
-
-## Important scope note
-The healthcare case study is deliberately generalized and includes no client code, internal documentation, customer data, private URLs, screenshots, or proprietary calculation rules. It describes work at a high level, not an employer-approved publication. PayFlow Ops and OrderSync are original, hypothetical portfolio concepts; their sample requirements, targets and roadmaps are illustrative, not shipped employer outcomes. My past employment in FinTech and B2B commerce is separate from these named concepts.
-
-**Publication gate:** Review [PUBLICATION_SAFETY_CHECKLIST.md](PUBLICATION_SAFETY_CHECKLIST.md) and applicable employer/client agreements before making this repository public.
+## Publication & attribution
+The healthcare case study is a generalized description of professional experience and may still require contractual approval before public release. PayFlow Ops and OrderSync are independent conceptual product designs, not shipped employer projects. All records and targets are fictional/proposed. Review [publication checklist](PUBLICATION_SAFETY_CHECKLIST.md) before publishing.
